@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "B0gkKCguL2s=",
+  "success": true,
+  "projectFilePath": "/Users/gokulnandhakumar/Projects/CollaborativeDocs/src/CollaborativeDocs.Contracts/CollaborativeDocs.Contracts.csproj",
+  "expectedPackageFiles": [
+    "/Users/gokulnandhakumar/.nuget/packages/microsoft.netcore.app.ref/8.0.28/microsoft.netcore.app.ref.8.0.28.nupkg.sha512",
+    "/Users/gokulnandhakumar/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.28/microsoft.aspnetcore.app.ref.8.0.28.nupkg.sha512"
+  ],
+  "logs": []
+}

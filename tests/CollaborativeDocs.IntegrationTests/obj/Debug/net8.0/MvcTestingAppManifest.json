@@ -1,0 +1,7 @@
+{
+  "CollaborativeDocs.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "\/Users\/gokulnandhakumar\/.gemini\/antigravity\/scratch\/CollaborativeDocs\/src\/CollaborativeDocs.Api",
+  "CollaborativeDocs.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "\/Users\/gokulnandhakumar\/.gemini\/antigravity\/scratch\/CollaborativeDocs\/src\/CollaborativeDocs.Application",
+  "CollaborativeDocs.Contracts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "\/Users\/gokulnandhakumar\/.gemini\/antigravity\/scratch\/CollaborativeDocs\/src\/CollaborativeDocs.Contracts",
+  "CollaborativeDocs.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "\/Users\/gokulnandhakumar\/.gemini\/antigravity\/scratch\/CollaborativeDocs\/src\/CollaborativeDocs.Domain",
+  "CollaborativeDocs.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "\/Users\/gokulnandhakumar\/.gemini\/antigravity\/scratch\/CollaborativeDocs\/src\/CollaborativeDocs.Infrastructure"
+}

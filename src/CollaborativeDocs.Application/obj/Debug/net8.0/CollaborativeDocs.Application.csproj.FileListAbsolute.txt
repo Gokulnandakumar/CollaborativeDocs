@@ -1,0 +1,17 @@
+/Users/gokulnandhakumar/.gemini/antigravity/scratch/CollaborativeDocs/src/CollaborativeDocs.Application/bin/Debug/net8.0/CollaborativeDocs.Application.deps.json
+/Users/gokulnandhakumar/.gemini/antigravity/scratch/CollaborativeDocs/src/CollaborativeDocs.Application/bin/Debug/net8.0/CollaborativeDocs.Application.dll
+/Users/gokulnandhakumar/.gemini/antigravity/scratch/CollaborativeDocs/src/CollaborativeDocs.Application/bin/Debug/net8.0/CollaborativeDocs.Application.pdb
+/Users/gokulnandhakumar/.gemini/antigravity/scratch/CollaborativeDocs/src/CollaborativeDocs.Application/bin/Debug/net8.0/CollaborativeDocs.Contracts.dll
+/Users/gokulnandhakumar/.gemini/antigravity/scratch/CollaborativeDocs/src/CollaborativeDocs.Application/bin/Debug/net8.0/CollaborativeDocs.Domain.dll
+/Users/gokulnandhakumar/.gemini/antigravity/scratch/CollaborativeDocs/src/CollaborativeDocs.Application/bin/Debug/net8.0/CollaborativeDocs.Domain.pdb
+/Users/gokulnandhakumar/.gemini/antigravity/scratch/CollaborativeDocs/src/CollaborativeDocs.Application/bin/Debug/net8.0/CollaborativeDocs.Contracts.pdb
+/Users/gokulnandhakumar/.gemini/antigravity/scratch/CollaborativeDocs/src/CollaborativeDocs.Application/obj/Debug/net8.0/CollaborativeDocs.Application.csproj.AssemblyReference.cache
+/Users/gokulnandhakumar/.gemini/antigravity/scratch/CollaborativeDocs/src/CollaborativeDocs.Application/obj/Debug/net8.0/CollaborativeDocs.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/gokulnandhakumar/.gemini/antigravity/scratch/CollaborativeDocs/src/CollaborativeDocs.Application/obj/Debug/net8.0/CollaborativeDocs.Application.AssemblyInfoInputs.cache
+/Users/gokulnandhakumar/.gemini/antigravity/scratch/CollaborativeDocs/src/CollaborativeDocs.Application/obj/Debug/net8.0/CollaborativeDocs.Application.AssemblyInfo.cs
+/Users/gokulnandhakumar/.gemini/antigravity/scratch/CollaborativeDocs/src/CollaborativeDocs.Application/obj/Debug/net8.0/CollaborativeDocs.Application.csproj.CoreCompileInputs.cache
+/Users/gokulnandhakumar/.gemini/antigravity/scratch/CollaborativeDocs/src/CollaborativeDocs.Application/obj/Debug/net8.0/Collabor.DCB799B4.Up2Date
+/Users/gokulnandhakumar/.gemini/antigravity/scratch/CollaborativeDocs/src/CollaborativeDocs.Application/obj/Debug/net8.0/CollaborativeDocs.Application.dll
+/Users/gokulnandhakumar/.gemini/antigravity/scratch/CollaborativeDocs/src/CollaborativeDocs.Application/obj/Debug/net8.0/refint/CollaborativeDocs.Application.dll
+/Users/gokulnandhakumar/.gemini/antigravity/scratch/CollaborativeDocs/src/CollaborativeDocs.Application/obj/Debug/net8.0/CollaborativeDocs.Application.pdb
+/Users/gokulnandhakumar/.gemini/antigravity/scratch/CollaborativeDocs/src/CollaborativeDocs.Application/obj/Debug/net8.0/ref/CollaborativeDocs.Application.dll

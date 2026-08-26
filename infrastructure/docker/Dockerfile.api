@@ -1,0 +1,30 @@
+# Stage 1: Build & Publish
+FROM mcr.microsoft.com/dotnet/sdk:8.0 AS build
+WORKDIR /src
+
+# Copy project files and restore dependencies
+COPY ["src/CollaborativeDocs.Domain/CollaborativeDocs.Domain.csproj", "src/CollaborativeDocs.Domain/"]
+COPY ["src/CollaborativeDocs.Contracts/CollaborativeDocs.Contracts.csproj", "src/CollaborativeDocs.Contracts/"]
+COPY ["src/CollaborativeDocs.Application/CollaborativeDocs.Application.csproj", "src/CollaborativeDocs.Application/"]
+COPY ["src/CollaborativeDocs.Infrastructure/CollaborativeDocs.Infrastructure.csproj", "src/CollaborativeDocs.Infrastructure/"]
+COPY ["src/CollaborativeDocs.Api/CollaborativeDocs.Api.csproj", "src/CollaborativeDocs.Api/"]
+
+RUN dotnet restore "src/CollaborativeDocs.Api/CollaborativeDocs.Api.csproj"
+
+# Copy all source files and publish
+COPY src/ src/
+WORKDIR "/src/src/CollaborativeDocs.Api"
+RUN dotnet publish "CollaborativeDocs.Api.csproj" -c Release -o /app/publish /p:UseAppHost=false
+
+# Stage 2: Production Runtime
+FROM mcr.microsoft.com/dotnet/aspnet:8.0 AS runtime
+WORKDIR /app
+
+EXPOSE 8080
+EXPOSE 8081
+
+ENV ASPNETCORE_URLS=http://+:8080
+ENV ASPNETCORE_ENVIRONMENT=Production
+
+COPY --from=build /app/publish .
+ENTRYPOINT ["dotnet", "CollaborativeDocs.Api.dll"]

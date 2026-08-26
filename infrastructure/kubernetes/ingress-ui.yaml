@@ -1,0 +1,76 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: collaborative-docs-ui
+  labels:
+    app: collaborative-docs-ui
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: collaborative-docs-ui
+  template:
+    metadata:
+      labels:
+        app: collaborative-docs-ui
+    spec:
+      containers:
+        - name: ui
+          image: collaborativedocs/ui:latest
+          ports:
+            - containerPort: 80
+          resources:
+            requests:
+              cpu: "100m"
+              memory: "64Mi"
+            limits:
+              cpu: "250m"
+              memory: "128Mi"
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: collaborative-docs-ui-service
+spec:
+  type: ClusterIP
+  ports:
+    - port: 80
+      targetPort: 80
+  selector:
+    app: collaborative-docs-ui
+---
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: collaborative-docs-ingress
+  annotations:
+    nginx.ingress.kubernetes.io/proxy-read-timeout: "3600"
+    nginx.ingress.kubernetes.io/proxy-send-timeout: "3600"
+    nginx.ingress.kubernetes.io/websocket-services: "collaborative-docs-api-service"
+spec:
+  ingressClassName: nginx
+  rules:
+    - host: app.collaborativedocs.local
+      http:
+        paths:
+          - path: /api
+            pathType: Prefix
+            backend:
+              service:
+                name: collaborative-docs-api-service
+                port:
+                  number: 80
+          - path: /hubs
+            pathType: Prefix
+            backend:
+              service:
+                name: collaborative-docs-api-service
+                port:
+                  number: 80
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: collaborative-docs-ui-service
+                port:
+                  number: 80

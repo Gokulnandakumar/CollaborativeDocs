@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CollaborativeDocs.Api/CollaborativeDocs.Api.csproj" />
+    <Project Path="src/CollaborativeDocs.Application/CollaborativeDocs.Application.csproj" />
+    <Project Path="src/CollaborativeDocs.Contracts/CollaborativeDocs.Contracts.csproj" />
+    <Project Path="src/CollaborativeDocs.Domain/CollaborativeDocs.Domain.csproj" />
+    <Project Path="src/CollaborativeDocs.Infrastructure/CollaborativeDocs.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CollaborativeDocs.ArchitectureTests/CollaborativeDocs.ArchitectureTests.csproj" />
+    <Project Path="tests/CollaborativeDocs.IntegrationTests/CollaborativeDocs.IntegrationTests.csproj" />
+    <Project Path="tests/CollaborativeDocs.UnitTests/CollaborativeDocs.UnitTests.csproj" />
+  </Folder>
+</Solution>

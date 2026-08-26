@@ -1,0 +1,78 @@
+version: '3.8'
+
+services:
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: collaborative_docs_sqlserver
+    environment:
+      - ACCEPT_EULA=Y
+      - SA_PASSWORD=Your_password123
+      - MSSQL_PID=Developer
+    ports:
+      - "1433:1433"
+    volumes:
+      - mssql_data:/var/opt/mssql
+    networks:
+      - doc_network
+    healthcheck:
+      test: ["CMD-SHELL", "/opt/mssql-tools18/bin/sqlcmd -S localhost -U sa -P 'Your_password123' -C -Q 'SELECT 1' || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  redis:
+    image: redis:7-alpine
+    container_name: collaborative_docs_redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    networks:
+      - doc_network
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+
+  api:
+    build:
+      context: .
+      dockerfile: infrastructure/docker/Dockerfile.api
+    container_name: collaborative_docs_api
+    environment:
+      - ConnectionStrings__DefaultConnection=Server=sqlserver,1433;Database=CollaborativeDocsDb;User Id=sa;Password=Your_password123;TrustServerCertificate=True;MultipleActiveResultSets=true
+      - ConnectionStrings__Redis=redis:6379
+      - JwtSettings__Secret=SuperSecretKeyForCollaborativeDocsProductionEnvironmentSecretKey1234567890!
+      - JwtSettings__Issuer=CollaborativeDocs
+      - JwtSettings__Audience=CollaborativeDocs
+      - ASPNETCORE_ENVIRONMENT=Development
+    ports:
+      - "5000:8080"
+    depends_on:
+      sqlserver:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    networks:
+      - doc_network
+
+  ui:
+    build:
+      context: .
+      dockerfile: infrastructure/docker/Dockerfile.ui
+    container_name: collaborative_docs_ui
+    ports:
+      - "4200:80"
+    depends_on:
+      - api
+    networks:
+      - doc_network
+
+volumes:
+  mssql_data:
+  redis_data:
+
+networks:
+  doc_network:
+    driver: bridge

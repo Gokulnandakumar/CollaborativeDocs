@@ -1,0 +1,11 @@
+/Users/gokulnandhakumar/.gemini/antigravity/scratch/CollaborativeDocs/src/CollaborativeDocs.Contracts/bin/Debug/net8.0/CollaborativeDocs.Contracts.deps.json
+/Users/gokulnandhakumar/.gemini/antigravity/scratch/CollaborativeDocs/src/CollaborativeDocs.Contracts/bin/Debug/net8.0/CollaborativeDocs.Contracts.dll
+/Users/gokulnandhakumar/.gemini/antigravity/scratch/CollaborativeDocs/src/CollaborativeDocs.Contracts/bin/Debug/net8.0/CollaborativeDocs.Contracts.pdb
+/Users/gokulnandhakumar/.gemini/antigravity/scratch/CollaborativeDocs/src/CollaborativeDocs.Contracts/obj/Debug/net8.0/CollaborativeDocs.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+/Users/gokulnandhakumar/.gemini/antigravity/scratch/CollaborativeDocs/src/CollaborativeDocs.Contracts/obj/Debug/net8.0/CollaborativeDocs.Contracts.AssemblyInfoInputs.cache
+/Users/gokulnandhakumar/.gemini/antigravity/scratch/CollaborativeDocs/src/CollaborativeDocs.Contracts/obj/Debug/net8.0/CollaborativeDocs.Contracts.AssemblyInfo.cs
+/Users/gokulnandhakumar/.gemini/antigravity/scratch/CollaborativeDocs/src/CollaborativeDocs.Contracts/obj/Debug/net8.0/CollaborativeDocs.Contracts.csproj.CoreCompileInputs.cache
+/Users/gokulnandhakumar/.gemini/antigravity/scratch/CollaborativeDocs/src/CollaborativeDocs.Contracts/obj/Debug/net8.0/CollaborativeDocs.Contracts.dll
+/Users/gokulnandhakumar/.gemini/antigravity/scratch/CollaborativeDocs/src/CollaborativeDocs.Contracts/obj/Debug/net8.0/refint/CollaborativeDocs.Contracts.dll
+/Users/gokulnandhakumar/.gemini/antigravity/scratch/CollaborativeDocs/src/CollaborativeDocs.Contracts/obj/Debug/net8.0/CollaborativeDocs.Contracts.pdb
+/Users/gokulnandhakumar/.gemini/antigravity/scratch/CollaborativeDocs/src/CollaborativeDocs.Contracts/obj/Debug/net8.0/ref/CollaborativeDocs.Contracts.dll
